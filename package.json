@@ -1,0 +1,1 @@
+{"name":"clepian-ai-toolkit","version":"0.1.0","type":"module","exports":"./index.js","engines":{"node":">=20"},"scripts":{"test":"node --test"},"license":"MIT","description":"Dependency-free client for OpenAI-compatible chat APIs"}
